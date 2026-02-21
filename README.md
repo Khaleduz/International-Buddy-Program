@@ -1,2 +1,2 @@
 # International-Buddy-Program
-Student Mentor
+Volunteer Student Mentor
